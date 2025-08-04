@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>حاسبة الطاقة الشمسية</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>حاسبة الطاقة الشمسية</h1>
+        <p>أدخل بيانات الأجهزة ثم حدد حجم اللوح وسعة البطارية لحساب النظام.</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>اسم الجهاز</th>
+                    <th>عدد الأجهزة</th>
+                    <th>قدرة الجهاز (W)</th>
+                    <th>عدد ساعات التشغيل</th>
+                </tr>
+            </thead>
+            <tbody id="deviceTable">
+            </tbody>
+        </table>
+        
+        <button id="addRowBtn">إضافة جهاز جديد</button>
+
+        <h2>إدخال حجم اللوح الشمسي:</h2>
+        <label for="panelPower">قدرة اللوح الواحد (W):</label>
+        <input type="number" id="panelPower" value="400">
+
+        <h2>إدخال سعة البطارية (Ah):</h2>
+        <label for="batteryCapacity">سعة البطارية الواحدة (Ah):</label>
+        <input type="number" id="batteryCapacity" value="200">
+
+        <h2>إجمالي الاستهلاك اليومي:</h2>
+        <p id="totalConsumption">0 Wh</p>
+
+        <h2>نتائج الحساب:</h2>
+        <p id="panelRequirement">لم يتم الحساب بعد</p>
+        <p id="batteryRequirement">لم يتم الحساب بعد</p>
+        <p id="inverterRequirement">لم يتم الحساب بعد</p>
+
+        <button id="calculateBtn">حساب النظام الشمسي</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

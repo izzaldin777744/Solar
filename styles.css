@@ -1,0 +1,101 @@
+/* الخلفية بتدرج أزرق عصري */
+body {
+    font-family: 'Poppins', sans-serif;
+    text-align: right;
+    direction: rtl;
+    background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d);
+    color: white;
+    margin: 0;
+    padding: 0;
+}
+
+/* تنسيق الحاوية الرئيسية */
+.container {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* العناوين */
+h1 {
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 24px;
+    color: #ffd700;
+    margin-top: 25px;
+}
+
+/* تصميم إدخال البيانات */
+input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    background: rgba(255, 255, 255, 0.3);
+    color: white;
+    text-align: right;
+}
+
+/* تحسين جدول البيانات */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+th, td {
+    padding: 15px;
+    border: none;
+    text-align: right;
+    font-size: 18px;
+    color: white;
+}
+
+th {
+    background-color: rgba(0, 51, 102, 0.8);
+}
+
+/* الأزرار */
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    background: linear-gradient(135deg, #ffd700, #ff8c00);
+    color: black;
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    border-radius: 12px;
+    transition: 0.3s ease-in-out;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #ff8c00, #ffd700);
+    transform: scale(1.1);
+}
+
+/* تنسيق النتائج */
+p {
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+    background-color: rgba(255, 255, 255, 0.3);
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    margin-top: 15px;
+}
